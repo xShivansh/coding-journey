@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Coding Journey Tracker",
+  "short_name": "Coding Journey",
+  "description": "Track your C++, DSA, problem solving, projects, and daily coding hours.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#0b1110",
+  "theme_color": "#0b1110",
+  "categories": ["education", "productivity", "utilities"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
